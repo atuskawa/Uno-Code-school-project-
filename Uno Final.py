@@ -286,7 +286,7 @@ def add_players_loop():
             time.sleep(2)
             continue
         if name.strip().lower() == "parel":
-            print("Daddy Parel, the Partner-Developer of this game.")
+            print("Jeremi Adam Parel, the Partner-Developer of this game.")
             time.sleep(2)
             continue        
         if name.strip().lower() == "abigail":
@@ -294,7 +294,7 @@ def add_players_loop():
             time.sleep(2)
             continue
         if name.strip().lower() == "rj":
-            print("Rj Romero, the Co-Developer of this game.")
+            print("Who?")
             time.sleep(2)
             exit()
 #------------------------------------------------------------------------------------------------------
@@ -350,3 +350,4 @@ def main_loop():
 main_loop()
 
 #developed by Julia Abigail Bautista, Josh Francis Yatco, and RJ Romero
+
